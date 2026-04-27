@@ -1,0 +1,51 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Generated outputs (large video, audio, JSON artifacts)
+outputs/
+!outputs/.gitkeep
+!outputs/clips/.gitkeep
+
+# Media files (large binaries)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.aac
+*.m4a
+
+# Reference & client assets (large originals)
+inputs/reference_video.mp4
+Scenes/
+
+# Google Workspace pointers
+*.gdoc
+*.gsheet
+*.gslides
+
+# Claude Code local settings (machine-specific permissions)
+.claude/settings.local.json
+.claude/launch.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
